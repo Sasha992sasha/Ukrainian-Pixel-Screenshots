@@ -1,0 +1,8 @@
+.gradle/
+build/
+app/build/
+local.properties
+work/
+*.iml
+.idea/
+runtime-audit-*.md

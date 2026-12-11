@@ -1,0 +1,10 @@
+plugins { id 'com.android.application'; id 'org.jetbrains.kotlin.android' }
+
+android { namespace 'uk.pixelscreenshots.diagnostics'; compileSdk 35
+    defaultConfig { applicationId 'uk.pixelscreenshots.diagnostics'; minSdk 27; targetSdk 35; versionCode 1; versionName '0.1.0' }
+    kotlinOptions { jvmTarget = '1.8' }
+}
+
+dependencies {
+    compileOnly files('libs/xposed-compile-stubs.jar')
+}
